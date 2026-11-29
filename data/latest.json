@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T03:04:47Z",
+  "generated_at": "2026-11-29T12:05:49Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -8,7 +8,7 @@
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: HTTPError"
+      "PLTR: URLError"
     ]
   },
   "assets": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3650.0,
+      "price": 3668.5,
       "change_percent": null,
-      "as_of": "2026-11-29T03:04:27Z",
+      "as_of": "2026-11-29T12:06:27Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 59363.0,
-      "change_percent": -0.952,
-      "as_of": "2026-11-29T03:03:55Z",
+      "price": 59007.0,
+      "change_percent": -0.495,
+      "as_of": "2026-11-29T12:06:23Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1646.36,
-      "change_percent": -1.019,
-      "as_of": "2026-11-29T03:04:14Z",
+      "price": 1636.11,
+      "change_percent": -0.899,
+      "as_of": "2026-11-29T12:06:34Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
