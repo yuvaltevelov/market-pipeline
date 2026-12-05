@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T19:11:30Z",
+  "generated_at": "2026-12-05T01:52:40Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -8,7 +8,7 @@
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: URLError"
+      "PLTR: HTTPError"
     ]
   },
   "assets": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3783.1201,
+      "price": 3795.1499,
       "change_percent": null,
-      "as_of": "2026-12-04T19:12:15Z",
+      "as_of": "2026-12-05T01:52:16Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 49360.0,
-      "change_percent": -4.362,
-      "as_of": "2026-12-04T19:11:38Z",
+      "price": 43760.0,
+      "change_percent": -16.654,
+      "as_of": "2026-12-05T01:51:22Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1554.34,
-      "change_percent": -1.593,
-      "as_of": "2026-12-04T19:11:20Z",
+      "price": 1371.87,
+      "change_percent": -14.353,
+      "as_of": "2026-12-05T01:51:22Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -130,6 +130,12 @@
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "published_at": "2026-12-04T21:30:00Z",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
