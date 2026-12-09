@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:36:57Z",
+  "generated_at": "2026-12-09T05:08:04Z",
   "status": "partial",
   "quality": {
-    "reported": 5,
-    "stale": 0,
+    "reported": 4,
+    "stale": 1,
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3766.6599,
+      "price": 3775.6899,
       "change_percent": null,
-      "as_of": "2026-12-08T20:36:56Z",
+      "as_of": "2026-12-09T05:07:56Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 47668.0,
-      "change_percent": 0.163,
-      "as_of": "2026-12-08T20:36:29Z",
+      "price": 47496.0,
+      "change_percent": 0.588,
+      "as_of": "2026-12-09T05:07:09Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1437.44,
-      "change_percent": -1.273,
-      "as_of": "2026-12-08T20:36:46Z",
+      "price": 1422.17,
+      "change_percent": -1.436,
+      "as_of": "2026-12-09T05:06:55Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -93,9 +93,9 @@
       "source": "FRED / EIA",
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "pricing_basis": "daily_spot",
-      "quality": "reported",
+      "quality": "stale",
       "verification": "single_source",
-      "warning": "המקור אינו אימות עצמאי נוסף"
+      "warning": "נתון ישן — אינו מחיר עדכני"
     },
     {
       "id": "VIX",
@@ -118,7 +118,7 @@
   "signals": [
     {
       "title": "אימות מקורות",
-      "text": "5 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
+      "text": "4 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
     },
     {
       "title": "זמן מדידה",
@@ -127,6 +127,10 @@
     {
       "title": "ניתוח זהיר",
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
+    },
+    {
+      "title": "מידע ישן",
+      "text": "1 נכסים סומנו כישנים ולא יוצגו כמחיר נוכחי."
     }
   ],
   "news": [
@@ -134,12 +138,6 @@
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "published_at": "2026-12-04T21:30:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "published_at": "2026-12-01T21:00:00Z",
       "source": "Federal Reserve"
     }
   ],
