@@ -1,15 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T08:20:14Z",
+  "generated_at": "2026-12-11T02:02:29Z",
   "status": "partial",
   "quality": {
-    "reported": 4,
+    "reported": 5,
     "stale": 0,
-    "unavailable": 2,
+    "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: HTTPError",
-      "XAUUSD: HTTPError"
+      "PLTR: HTTPError"
     ]
   },
   "assets": [
@@ -36,16 +35,16 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": null,
+      "price": 3657.5901,
       "change_percent": null,
-      "as_of": null,
-      "granularity": null,
+      "as_of": "2026-12-11T02:02:23Z",
+      "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
       "pricing_basis": "indicative_spot",
-      "quality": "unavailable",
-      "verification": "none",
-      "warning": "source_unavailable"
+      "quality": "reported",
+      "verification": "single_source",
+      "warning": "המקור אינו אימות עצמאי נוסף"
     },
     {
       "id": "BTC",
@@ -53,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 48232.0,
-      "change_percent": 0.2,
-      "as_of": "2026-12-10T08:19:16Z",
+      "price": 47222.0,
+      "change_percent": -3.553,
+      "as_of": "2026-12-11T02:01:34Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -70,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1474.58,
-      "change_percent": 2.807,
-      "as_of": "2026-12-10T08:19:21Z",
+      "price": 1457.05,
+      "change_percent": -1.359,
+      "as_of": "2026-12-11T02:01:24Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -104,9 +103,9 @@
       "description": "מדד תנודתיות",
       "currency": "index",
       "unit": "index",
-      "price": 21.83,
-      "change_percent": -6.148,
-      "as_of": "2026-12-08",
+      "price": 20.73,
+      "change_percent": -5.039,
+      "as_of": "2026-12-09",
       "granularity": "date",
       "source": "FRED / CBOE",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
@@ -119,7 +118,7 @@
   "signals": [
     {
       "title": "אימות מקורות",
-      "text": "4 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
+      "text": "5 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
     },
     {
       "title": "זמן מדידה",
@@ -130,25 +129,6 @@
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
     }
   ],
-  "news": [
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_at": "2026-12-09T19:00:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "published_at": "2026-12-09T19:00:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "published_at": "2026-12-04T21:30:00Z",
-      "source": "Federal Reserve"
-    }
-  ],
+  "news": [],
   "disclaimer": "נתוני מקור חינמי, חלקם מעוכבים או אינדיקטיביים. ללא אימות צולב וללא המלצת השקעה."
 }
