@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T18:18:39Z",
+  "generated_at": "2026-12-12T09:56:38Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3723.21,
+      "price": 3731.4199,
       "change_percent": null,
-      "as_of": "2026-12-11T18:18:25Z",
+      "as_of": "2026-12-12T09:56:26Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 46853.0,
-      "change_percent": -1.587,
-      "as_of": "2026-12-11T18:17:52Z",
+      "price": 47601.0,
+      "change_percent": 1.694,
+      "as_of": "2026-12-12T09:56:15Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1442.49,
-      "change_percent": -1.855,
-      "as_of": "2026-12-11T18:17:52Z",
+      "price": 1461.55,
+      "change_percent": 0.605,
+      "as_of": "2026-12-12T09:56:27Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -152,12 +152,6 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "published_at": "2026-12-09T19:00:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "published_at": "2026-12-04T21:30:00Z",
       "source": "Federal Reserve"
     }
   ],
