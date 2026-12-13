@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T02:04:03Z",
+  "generated_at": "2026-12-13T16:06:55Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -8,7 +8,7 @@
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: URLError"
+      "PLTR: HTTPError"
     ]
   },
   "assets": [
@@ -37,7 +37,7 @@
       "unit": "troy_oz",
       "price": 3731.4199,
       "change_percent": null,
-      "as_of": "2026-12-13T02:04:57Z",
+      "as_of": "2026-12-13T16:06:28Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 47854.0,
-      "change_percent": 0.705,
-      "as_of": "2026-12-13T02:04:22Z",
+      "price": 47758.0,
+      "change_percent": -0.764,
+      "as_of": "2026-12-13T16:06:13Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1465.93,
-      "change_percent": 0.527,
-      "as_of": "2026-12-13T02:04:26Z",
+      "price": 1475.81,
+      "change_percent": 0.247,
+      "as_of": "2026-12-13T16:06:24Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
