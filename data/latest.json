@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T15:09:13Z",
+  "generated_at": "2026-12-17T19:46:24Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3663.9299,
+      "price": 3711.3101,
       "change_percent": null,
-      "as_of": "2026-12-17T15:09:07Z",
+      "as_of": "2026-12-17T19:46:07Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 45791.0,
-      "change_percent": 5.992,
-      "as_of": "2026-12-17T15:08:14Z",
+      "price": 45936.0,
+      "change_percent": 5.314,
+      "as_of": "2026-12-17T19:46:08Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1478.51,
-      "change_percent": 11.141,
-      "as_of": "2026-12-17T15:08:24Z",
+      "price": 1488.04,
+      "change_percent": 10.558,
+      "as_of": "2026-12-17T19:46:08Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -131,15 +131,21 @@
   ],
   "news": [
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "published_at": "2026-12-11T16:00:00Z",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "published_at": "2026-12-17T16:00:00Z",
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "published_at": "2026-12-10T16:45:00Z",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "published_at": "2026-12-17T16:00:00Z",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "published_at": "2026-12-11T16:00:00Z",
       "source": "Federal Reserve"
     }
   ],
