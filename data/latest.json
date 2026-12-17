@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T20:03:36Z",
+  "generated_at": "2026-12-17T01:26:12Z",
   "status": "partial",
   "quality": {
-    "reported": 4,
-    "stale": 1,
+    "reported": 5,
+    "stale": 0,
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3644.29,
+      "price": 3664.1201,
       "change_percent": null,
-      "as_of": "2026-12-16T20:03:36Z",
+      "as_of": "2026-12-17T01:26:06Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 43709.0,
-      "change_percent": -3.803,
-      "as_of": "2026-12-16T20:02:27Z",
+      "price": 44589.0,
+      "change_percent": 0.111,
+      "as_of": "2026-12-17T01:25:00Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1350.92,
-      "change_percent": -4.065,
-      "as_of": "2026-12-16T20:02:17Z",
+      "price": 1377.98,
+      "change_percent": -0.774,
+      "as_of": "2026-12-17T01:25:00Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -86,16 +86,16 @@
       "description": "נפט · חבית",
       "currency": "USD",
       "unit": "barrel",
-      "price": 101.36,
-      "change_percent": 6.482,
-      "as_of": "2026-12-08",
+      "price": 83.33,
+      "change_percent": -1.127,
+      "as_of": "2026-12-15",
       "granularity": "date",
       "source": "FRED / EIA",
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "pricing_basis": "daily_spot",
-      "quality": "stale",
+      "quality": "reported",
       "verification": "single_source",
-      "warning": "נתון ישן — אינו מחיר עדכני"
+      "warning": "המקור אינו אימות עצמאי נוסף"
     },
     {
       "id": "VIX",
@@ -118,7 +118,7 @@
   "signals": [
     {
       "title": "אימות מקורות",
-      "text": "4 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
+      "text": "5 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
     },
     {
       "title": "זמן מדידה",
@@ -127,10 +127,6 @@
     {
       "title": "ניתוח זהיר",
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
-    },
-    {
-      "title": "מידע ישן",
-      "text": "1 נכסים סומנו כישנים ולא יוצגו כמחיר נוכחי."
     }
   ],
   "news": [
