@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T21:00:46Z",
+  "generated_at": "2026-12-19T22:15:34Z",
   "status": "partial",
   "quality": {
     "reported": 3,
@@ -39,7 +39,7 @@
       "unit": "troy_oz",
       "price": 3657.75,
       "change_percent": null,
-      "as_of": "2026-12-19T21:00:30Z",
+      "as_of": "2026-12-19T22:15:30Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -54,9 +54,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 46972.0,
-      "change_percent": 2.973,
-      "as_of": "2026-12-19T21:00:01Z",
+      "price": 47039.0,
+      "change_percent": 2.518,
+      "as_of": "2026-12-19T22:14:44Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -71,9 +71,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1548.5,
-      "change_percent": 3.517,
-      "as_of": "2026-12-19T21:00:01Z",
+      "price": 1555.99,
+      "change_percent": 2.062,
+      "as_of": "2026-12-19T22:14:44Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -131,6 +131,25 @@
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published_at": "2026-12-17T20:30:00Z",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "published_at": "2026-12-17T16:00:00Z",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "published_at": "2026-12-17T16:00:00Z",
+      "source": "Federal Reserve"
+    }
+  ],
   "disclaimer": "נתוני מקור חינמי, חלקם מעוכבים או אינדיקטיביים. ללא אימות צולב וללא המלצת השקעה."
 }
