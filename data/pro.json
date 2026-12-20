@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T14:39:30Z",
+  "generated_at": "2026-12-20T20:10:03Z",
   "status": "partial",
   "coverage": {
     "valid": 23,
@@ -7696,25 +7696,21 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1797771600,
-      "score": 88,
+      "as_of": 1797793200,
+      "score": 79,
       "bias": "bullish",
       "reasons": [
         "ממוצע 20 מעל 50",
-        "מחיר מעל ממוצע 200",
-        "CMF חיובי (פרוקסי ללחץ קנייה)"
+        "מחיר מעל ממוצע 200"
       ],
-      "flags": [
-        "נפח חריג פי 4.57 מהממוצע",
-        "נזילות דובי — תבנית בלבד, לא ראיה למניפולציה"
-      ],
+      "flags": [],
       "backtest": {
         "status": "measured",
-        "trades": 9,
-        "win_rate_pct": 44.4,
-        "total_return_pct": -2.68,
-        "max_drawdown_pct": -3.45,
-        "buy_hold_same_window_pct": -2.03,
+        "trades": 10,
+        "win_rate_pct": 30.0,
+        "total_return_pct": -6.67,
+        "max_drawdown_pct": -6.85,
+        "buy_hold_same_window_pct": -3.07,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -7725,49 +7721,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 47047.3,
-        "ema20": 46650.7675,
-        "ema50": 46417.8742,
-        "sma200": 46099.966,
-        "rsi14": 61.4978,
-        "atr14": 328.6204,
-        "momentum20_pct": 0.5233,
-        "change_pct": 1.2491,
-        "rvol": 4.5657,
-        "cmf20": 0.1077,
-        "mfi14": 46.3079,
+        "close": 46834.4,
+        "ema20": 46642.1004,
+        "ema50": 46458.4705,
+        "sma200": 46070.208,
+        "rsi14": 54.4401,
+        "atr14": 359.4929,
+        "momentum20_pct": -0.4383,
+        "change_pct": 0.0021,
+        "rvol": 0.8456,
+        "cmf20": -0.0124,
+        "mfi14": 55.0195,
         "obv_direction": 1,
-        "rolling_vwap20": 46771.1214,
+        "rolling_vwap20": 46597.8781,
         "volume_available": true,
-        "sweep": "bearish",
+        "sweep": "none",
         "breakout": "none",
         "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1797487200,
-          "close": 45059.1
-        },
-        {
-          "time": 1797490800,
-          "close": 45172.6
-        },
-        {
-          "time": 1797494400,
-          "close": 44848.5
-        },
-        {
-          "time": 1797498000,
-          "close": 44910.5
-        },
-        {
-          "time": 1797501600,
-          "close": 45379.6
-        },
-        {
-          "time": 1797505200,
-          "close": 45707.3
-        },
         {
           "time": 1797508800,
           "close": 45548.4
@@ -8063,10 +8035,34 @@
         {
           "time": 1797771600,
           "close": 47047.3
+        },
+        {
+          "time": 1797775200,
+          "close": 46140.1
+        },
+        {
+          "time": 1797778800,
+          "close": 46339.6
+        },
+        {
+          "time": 1797782400,
+          "close": 46724.1
+        },
+        {
+          "time": 1797786000,
+          "close": 46680.0
+        },
+        {
+          "time": 1797789600,
+          "close": 46833.4
+        },
+        {
+          "time": 1797793200,
+          "close": 46834.4
         }
       ],
       "currency": "USD",
-      "price": 47047.3,
+      "price": 46834.4,
       "volume_source": "exchange volume"
     },
     {
@@ -8467,7 +8463,7 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1797771600,
+      "as_of": 1797793200,
       "score": 87,
       "bias": "bullish",
       "reasons": [
@@ -8475,17 +8471,14 @@
         "מחיר מעל ממוצע 200",
         "CMF חיובי (פרוקסי ללחץ קנייה)"
       ],
-      "flags": [
-        "נזילות דובי — תבנית בלבד, לא ראיה למניפולציה",
-        "פער שווי הוגן שורי — תבנית בלבד, לא ראיה למניפולציה"
-      ],
+      "flags": [],
       "backtest": {
         "status": "measured",
         "trades": 11,
         "win_rate_pct": 27.3,
-        "total_return_pct": 3.6,
-        "max_drawdown_pct": -3.19,
-        "buy_hold_same_window_pct": 6.13,
+        "total_return_pct": 0.65,
+        "max_drawdown_pct": -4.68,
+        "buy_hold_same_window_pct": 4.5,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -8496,49 +8489,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 1562.88,
-        "ema20": 1551.3902,
-        "ema50": 1531.8247,
-        "sma200": 1456.586,
-        "rsi14": 62.3847,
-        "atr14": 12.8658,
-        "momentum20_pct": 1.3199,
-        "change_pct": 0.5559,
-        "rvol": 1.734,
-        "cmf20": 0.1653,
-        "mfi14": 55.3969,
+        "close": 1553.84,
+        "ema20": 1547.8517,
+        "ema50": 1534.1055,
+        "sma200": 1458.9853,
+        "rsi14": 54.2161,
+        "atr14": 16.1158,
+        "momentum20_pct": -0.5981,
+        "change_pct": 0.1308,
+        "rvol": 0.6084,
+        "cmf20": 0.1382,
+        "mfi14": 54.6129,
         "obv_direction": 1,
-        "rolling_vwap20": 1551.6478,
+        "rolling_vwap20": 1542.3361,
         "volume_available": true,
-        "sweep": "bearish",
+        "sweep": "none",
         "breakout": "none",
-        "fvg": "bullish"
+        "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1797487200,
-          "close": 1404.16
-        },
-        {
-          "time": 1797490800,
-          "close": 1405.85
-        },
-        {
-          "time": 1797494400,
-          "close": 1401.17
-        },
-        {
-          "time": 1797498000,
-          "close": 1405.58
-        },
-        {
-          "time": 1797501600,
-          "close": 1421.8
-        },
-        {
-          "time": 1797505200,
-          "close": 1432.56
-        },
         {
           "time": 1797508800,
           "close": 1439.47
@@ -8834,10 +8803,34 @@
         {
           "time": 1797771600,
           "close": 1562.88
+        },
+        {
+          "time": 1797775200,
+          "close": 1523.23
+        },
+        {
+          "time": 1797778800,
+          "close": 1532.51
+        },
+        {
+          "time": 1797782400,
+          "close": 1542.7
+        },
+        {
+          "time": 1797786000,
+          "close": 1546.72
+        },
+        {
+          "time": 1797789600,
+          "close": 1551.81
+        },
+        {
+          "time": 1797793200,
+          "close": 1553.84
         }
       ],
       "currency": "USD",
-      "price": 1562.88,
+      "price": 1553.84,
       "volume_source": "exchange volume"
     }
   ],
