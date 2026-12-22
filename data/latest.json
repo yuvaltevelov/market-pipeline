@@ -1,16 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:08:11Z",
+  "generated_at": "2026-12-22T01:32:37Z",
   "status": "partial",
   "quality": {
-    "reported": 3,
+    "reported": 5,
     "stale": 0,
-    "unavailable": 3,
+    "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: HTTPError",
-      "BRENT: HTTPError",
-      "VIX: HTTPError"
+      "PLTR: HTTPError"
     ]
   },
   "assets": [
@@ -37,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3618.1101,
+      "price": 3606.8201,
       "change_percent": null,
-      "as_of": "2026-12-21T19:08:04Z",
+      "as_of": "2026-12-22T01:32:35Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -54,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 44728.0,
-      "change_percent": -4.515,
-      "as_of": "2026-12-21T19:07:24Z",
+      "price": 44840.0,
+      "change_percent": -2.344,
+      "as_of": "2026-12-22T01:31:50Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -71,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1474.8,
-      "change_percent": -5.006,
-      "as_of": "2026-12-21T19:07:32Z",
+      "price": 1477.86,
+      "change_percent": -2.535,
+      "as_of": "2026-12-22T01:31:50Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -88,16 +86,16 @@
       "description": "נפט · חבית",
       "currency": "USD",
       "unit": "barrel",
-      "price": null,
-      "change_percent": null,
-      "as_of": null,
-      "granularity": null,
+      "price": 83.33,
+      "change_percent": -1.127,
+      "as_of": "2026-12-15",
+      "granularity": "date",
       "source": "FRED / EIA",
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "pricing_basis": "daily_spot",
-      "quality": "unavailable",
-      "verification": "none",
-      "warning": "source_unavailable"
+      "quality": "reported",
+      "verification": "single_source",
+      "warning": "המקור אינו אימות עצמאי נוסף"
     },
     {
       "id": "VIX",
@@ -105,22 +103,22 @@
       "description": "מדד תנודתיות",
       "currency": "index",
       "unit": "index",
-      "price": null,
-      "change_percent": null,
-      "as_of": null,
-      "granularity": null,
+      "price": 17.39,
+      "change_percent": -14.671,
+      "as_of": "2026-12-18",
+      "granularity": "date",
       "source": "FRED / CBOE",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "pricing_basis": "daily_close",
-      "quality": "unavailable",
-      "verification": "none",
-      "warning": "source_unavailable"
+      "quality": "reported",
+      "verification": "single_source",
+      "warning": "המקור אינו אימות עצמאי נוסף"
     }
   ],
   "signals": [
     {
       "title": "אימות מקורות",
-      "text": "3 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
+      "text": "5 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
     },
     {
       "title": "זמן מדידה",
@@ -132,6 +130,12 @@
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published_at": "2026-12-21T21:00:00Z",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
