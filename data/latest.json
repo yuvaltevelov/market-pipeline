@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T16:35:25Z",
+  "generated_at": "2026-12-24T21:37:47Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3633.8601,
+      "price": 3636.99,
       "change_percent": null,
-      "as_of": "2026-12-24T16:35:10Z",
+      "as_of": "2026-12-24T21:37:40Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 49734.0,
-      "change_percent": 6.288,
-      "as_of": "2026-12-24T16:35:03Z",
+      "price": 48459.0,
+      "change_percent": 3.194,
+      "as_of": "2026-12-24T21:36:35Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1580.93,
-      "change_percent": 5.315,
-      "as_of": "2026-12-24T16:35:14Z",
+      "price": 1545.62,
+      "change_percent": 1.861,
+      "as_of": "2026-12-24T21:36:50Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -134,12 +134,6 @@
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "published_at": "2026-12-21T21:00:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "published_at": "2026-12-17T20:30:00Z",
       "source": "Federal Reserve"
     }
   ],
