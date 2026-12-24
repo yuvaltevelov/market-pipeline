@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T08:57:14Z",
+  "generated_at": "2026-12-24T16:35:25Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -8,7 +8,7 @@
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
-      "PLTR: URLError"
+      "PLTR: HTTPError"
     ]
   },
   "assets": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3654.73,
+      "price": 3633.8601,
       "change_percent": null,
-      "as_of": "2026-12-24T08:58:10Z",
+      "as_of": "2026-12-24T16:35:10Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 48048.0,
-      "change_percent": 1.699,
-      "as_of": "2026-12-24T08:57:41Z",
+      "price": 49734.0,
+      "change_percent": 6.288,
+      "as_of": "2026-12-24T16:35:03Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1566.49,
-      "change_percent": 3.076,
-      "as_of": "2026-12-24T08:57:23Z",
+      "price": 1580.93,
+      "change_percent": 5.315,
+      "as_of": "2026-12-24T16:35:14Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -103,9 +103,9 @@
       "description": "מדד תנודתיות",
       "currency": "index",
       "unit": "index",
-      "price": 17.35,
-      "change_percent": 2.059,
-      "as_of": "2026-12-22",
+      "price": 15.68,
+      "change_percent": -9.625,
+      "as_of": "2026-12-23",
       "granularity": "date",
       "source": "FRED / CBOE",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
@@ -140,18 +140,6 @@
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "published_at": "2026-12-17T20:30:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "published_at": "2026-12-17T16:00:00Z",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "published_at": "2026-12-17T16:00:00Z",
       "source": "Federal Reserve"
     }
   ],
