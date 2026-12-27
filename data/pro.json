@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T15:27:02Z",
+  "generated_at": "2026-12-27T20:45:48Z",
   "status": "partial",
   "coverage": {
-    "valid": 23,
-    "unavailable": 1,
+    "valid": 20,
+    "unavailable": 4,
     "cross_verified": 0,
     "total": 24
   },
@@ -405,373 +405,27 @@
       "source_url": "https://finance.yahoo.com/quote/PLTR/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "reported",
-      "error": null,
-      "bars": 141,
-      "as_of": 1798135200,
-      "score": 71,
-      "bias": "bullish",
-      "reasons": [
-        "ממוצע 20 מעל 50"
-      ],
-      "flags": [
-        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
-      ],
+      "status": "unavailable",
+      "error": "ValueError",
+      "score": null,
+      "bias": "unavailable",
+      "price": null,
+      "as_of": null,
+      "indicators": {},
       "backtest": {
-        "status": "insufficient_history",
-        "trades": 0,
-        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+        "status": "not_run"
       },
+      "chart": [],
+      "reasons": [
+        "לא התקבלו מספיק נתונים אמינים מהספק"
+      ],
+      "flags": [],
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      },
-      "indicators": {
-        "close": 207.55,
-        "ema20": 206.2251,
-        "ema50": 200.1289,
-        "sma200": null,
-        "rsi14": 64.3293,
-        "atr14": 1.8709,
-        "momentum20_pct": -0.5868,
-        "change_pct": -0.1683,
-        "rvol": null,
-        "cmf20": null,
-        "mfi14": null,
-        "obv_direction": null,
-        "rolling_vwap20": null,
-        "volume_available": false,
-        "sweep": "none",
-        "breakout": "none",
-        "fvg": "none"
-      },
-      "chart": [
-        {
-          "time": 1796830200,
-          "close": 187.50999
-        },
-        {
-          "time": 1796833800,
-          "close": 186.71001
-        },
-        {
-          "time": 1796837400,
-          "close": 186.7
-        },
-        {
-          "time": 1796841000,
-          "close": 187.09
-        },
-        {
-          "time": 1796844600,
-          "close": 185.9201
-        },
-        {
-          "time": 1796848200,
-          "close": 188.46001
-        },
-        {
-          "time": 1796913000,
-          "close": 186.862
-        },
-        {
-          "time": 1796916600,
-          "close": 185.19
-        },
-        {
-          "time": 1796920200,
-          "close": 185.64999
-        },
-        {
-          "time": 1796923800,
-          "close": 183.61
-        },
-        {
-          "time": 1796927400,
-          "close": 182.745
-        },
-        {
-          "time": 1796931000,
-          "close": 181.015
-        },
-        {
-          "time": 1796934600,
-          "close": 180.85001
-        },
-        {
-          "time": 1796999400,
-          "close": 177.33
-        },
-        {
-          "time": 1797003000,
-          "close": 179.72501
-        },
-        {
-          "time": 1797006600,
-          "close": 179.05
-        },
-        {
-          "time": 1797010200,
-          "close": 179.96001
-        },
-        {
-          "time": 1797013800,
-          "close": 179.44501
-        },
-        {
-          "time": 1797017400,
-          "close": 179.77
-        },
-        {
-          "time": 1797021000,
-          "close": 179.81
-        },
-        {
-          "time": 1797258600,
-          "close": 182.53999
-        },
-        {
-          "time": 1797262200,
-          "close": 179.39999
-        },
-        {
-          "time": 1797265800,
-          "close": 177.28999
-        },
-        {
-          "time": 1797269400,
-          "close": 176.64
-        },
-        {
-          "time": 1797273000,
-          "close": 176.84
-        },
-        {
-          "time": 1797276600,
-          "close": 177.735
-        },
-        {
-          "time": 1797280200,
-          "close": 175.89999
-        },
-        {
-          "time": 1797345000,
-          "close": 178.89999
-        },
-        {
-          "time": 1797348600,
-          "close": 180.59
-        },
-        {
-          "time": 1797352200,
-          "close": 180.7
-        },
-        {
-          "time": 1797355800,
-          "close": 180.455
-        },
-        {
-          "time": 1797359400,
-          "close": 179.255
-        },
-        {
-          "time": 1797363000,
-          "close": 178.685
-        },
-        {
-          "time": 1797366600,
-          "close": 177.95
-        },
-        {
-          "time": 1797431400,
-          "close": 180.73
-        },
-        {
-          "time": 1797435000,
-          "close": 178.97501
-        },
-        {
-          "time": 1797438600,
-          "close": 179.66051
-        },
-        {
-          "time": 1797442200,
-          "close": 179.17999
-        },
-        {
-          "time": 1797445800,
-          "close": 182.94501
-        },
-        {
-          "time": 1797449400,
-          "close": 183.825
-        },
-        {
-          "time": 1797453000,
-          "close": 182.88
-        },
-        {
-          "time": 1797517800,
-          "close": 188.7925
-        },
-        {
-          "time": 1797521400,
-          "close": 190.98
-        },
-        {
-          "time": 1797525000,
-          "close": 191.97501
-        },
-        {
-          "time": 1797528600,
-          "close": 193.04781
-        },
-        {
-          "time": 1797532200,
-          "close": 193.66
-        },
-        {
-          "time": 1797535800,
-          "close": 195.815
-        },
-        {
-          "time": 1797539400,
-          "close": 194.74001
-        },
-        {
-          "time": 1797604200,
-          "close": 205.35001
-        },
-        {
-          "time": 1797607800,
-          "close": 205.31
-        },
-        {
-          "time": 1797611400,
-          "close": 204.655
-        },
-        {
-          "time": 1797615000,
-          "close": 203.795
-        },
-        {
-          "time": 1797618600,
-          "close": 203.86
-        },
-        {
-          "time": 1797622200,
-          "close": 203.72
-        },
-        {
-          "time": 1797625800,
-          "close": 204.28999
-        },
-        {
-          "time": 1797863400,
-          "close": 205.9399
-        },
-        {
-          "time": 1797867000,
-          "close": 205.30499
-        },
-        {
-          "time": 1797870600,
-          "close": 207.85001
-        },
-        {
-          "time": 1797874200,
-          "close": 208.42
-        },
-        {
-          "time": 1797877800,
-          "close": 208.77499
-        },
-        {
-          "time": 1797881400,
-          "close": 208.83
-        },
-        {
-          "time": 1797885000,
-          "close": 207.00999
-        },
-        {
-          "time": 1797949800,
-          "close": 206.155
-        },
-        {
-          "time": 1797953400,
-          "close": 204.50999
-        },
-        {
-          "time": 1797957000,
-          "close": 203.73
-        },
-        {
-          "time": 1797960600,
-          "close": 205.32001
-        },
-        {
-          "time": 1797964200,
-          "close": 205.325
-        },
-        {
-          "time": 1797967800,
-          "close": 204.5997
-        },
-        {
-          "time": 1797971400,
-          "close": 205.75
-        },
-        {
-          "time": 1798036200,
-          "close": 205.77499
-        },
-        {
-          "time": 1798039800,
-          "close": 207.675
-        },
-        {
-          "time": 1798043400,
-          "close": 207.3125
-        },
-        {
-          "time": 1798047000,
-          "close": 207.74001
-        },
-        {
-          "time": 1798050600,
-          "close": 207.52
-        },
-        {
-          "time": 1798054200,
-          "close": 207.63
-        },
-        {
-          "time": 1798057800,
-          "close": 207.82001
-        },
-        {
-          "time": 1798122600,
-          "close": 207.87
-        },
-        {
-          "time": 1798126200,
-          "close": 208.14999
-        },
-        {
-          "time": 1798129800,
-          "close": 207.89999
-        },
-        {
-          "time": 1798135200,
-          "close": 207.55
-        }
-      ],
-      "currency": "USD",
-      "price": 207.5500030517578,
-      "volume_source": "unavailable"
+      }
     },
     {
       "id": "NVDA",
@@ -2695,373 +2349,27 @@
       "source_url": "https://finance.yahoo.com/quote/SPY/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "reported",
-      "error": null,
-      "bars": 141,
-      "as_of": 1798135200,
-      "score": 66,
-      "bias": "bullish",
-      "reasons": [
-        "ממוצע 20 מעל 50"
-      ],
-      "flags": [
-        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
-      ],
+      "status": "unavailable",
+      "error": "ValueError",
+      "score": null,
+      "bias": "unavailable",
+      "price": null,
+      "as_of": null,
+      "indicators": {},
       "backtest": {
-        "status": "insufficient_history",
-        "trades": 0,
-        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+        "status": "not_run"
       },
+      "chart": [],
+      "reasons": [
+        "לא התקבלו מספיק נתונים אמינים מהספק"
+      ],
+      "flags": [],
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      },
-      "indicators": {
-        "close": 738.96,
-        "ema20": 732.4161,
-        "ema50": 725.0158,
-        "sma200": null,
-        "rsi14": 74.4874,
-        "atr14": 2.3643,
-        "momentum20_pct": 1.1858,
-        "change_pct": -0.1716,
-        "rvol": null,
-        "cmf20": null,
-        "mfi14": null,
-        "obv_direction": null,
-        "rolling_vwap20": null,
-        "volume_available": false,
-        "sweep": "none",
-        "breakout": "none",
-        "fvg": "none"
-      },
-      "chart": [
-        {
-          "time": 1796830200,
-          "close": 724.34003
-        },
-        {
-          "time": 1796833800,
-          "close": 723.13
-        },
-        {
-          "time": 1796837400,
-          "close": 723.09003
-        },
-        {
-          "time": 1796841000,
-          "close": 717.33002
-        },
-        {
-          "time": 1796844600,
-          "close": 716.26001
-        },
-        {
-          "time": 1796848200,
-          "close": 724.63
-        },
-        {
-          "time": 1796913000,
-          "close": 714.57001
-        },
-        {
-          "time": 1796916600,
-          "close": 711.84998
-        },
-        {
-          "time": 1796920200,
-          "close": 709.21002
-        },
-        {
-          "time": 1796923800,
-          "close": 705.78998
-        },
-        {
-          "time": 1796927400,
-          "close": 706.69
-        },
-        {
-          "time": 1796931000,
-          "close": 704.65002
-        },
-        {
-          "time": 1796934600,
-          "close": 703.41998
-        },
-        {
-          "time": 1796999400,
-          "close": 705.33002
-        },
-        {
-          "time": 1797003000,
-          "close": 709.98999
-        },
-        {
-          "time": 1797006600,
-          "close": 708.69501
-        },
-        {
-          "time": 1797010200,
-          "close": 709.40997
-        },
-        {
-          "time": 1797013800,
-          "close": 708.09991
-        },
-        {
-          "time": 1797017400,
-          "close": 705.48999
-        },
-        {
-          "time": 1797021000,
-          "close": 705.37
-        },
-        {
-          "time": 1797258600,
-          "close": 710.15997
-        },
-        {
-          "time": 1797262200,
-          "close": 707.42999
-        },
-        {
-          "time": 1797265800,
-          "close": 699.92999
-        },
-        {
-          "time": 1797269400,
-          "close": 701.92999
-        },
-        {
-          "time": 1797273000,
-          "close": 701.78003
-        },
-        {
-          "time": 1797276600,
-          "close": 700.77502
-        },
-        {
-          "time": 1797280200,
-          "close": 697.39001
-        },
-        {
-          "time": 1797345000,
-          "close": 695.47998
-        },
-        {
-          "time": 1797348600,
-          "close": 695.59003
-        },
-        {
-          "time": 1797352200,
-          "close": 692.96002
-        },
-        {
-          "time": 1797355800,
-          "close": 692.80017
-        },
-        {
-          "time": 1797359400,
-          "close": 693.72998
-        },
-        {
-          "time": 1797363000,
-          "close": 692.25
-        },
-        {
-          "time": 1797366600,
-          "close": 688.53003
-        },
-        {
-          "time": 1797431400,
-          "close": 691.005
-        },
-        {
-          "time": 1797435000,
-          "close": 688.70001
-        },
-        {
-          "time": 1797438600,
-          "close": 691.9505
-        },
-        {
-          "time": 1797442200,
-          "close": 692.81
-        },
-        {
-          "time": 1797445800,
-          "close": 697.41998
-        },
-        {
-          "time": 1797449400,
-          "close": 698.10999
-        },
-        {
-          "time": 1797453000,
-          "close": 696.09003
-        },
-        {
-          "time": 1797517800,
-          "close": 711.90002
-        },
-        {
-          "time": 1797521400,
-          "close": 714.45001
-        },
-        {
-          "time": 1797525000,
-          "close": 715.41998
-        },
-        {
-          "time": 1797528600,
-          "close": 717.66998
-        },
-        {
-          "time": 1797532200,
-          "close": 716.22998
-        },
-        {
-          "time": 1797535800,
-          "close": 718.57501
-        },
-        {
-          "time": 1797539400,
-          "close": 719.09003
-        },
-        {
-          "time": 1797604200,
-          "close": 721.59998
-        },
-        {
-          "time": 1797607800,
-          "close": 726.12
-        },
-        {
-          "time": 1797611400,
-          "close": 727.97998
-        },
-        {
-          "time": 1797615000,
-          "close": 726.23999
-        },
-        {
-          "time": 1797618600,
-          "close": 726.14001
-        },
-        {
-          "time": 1797622200,
-          "close": 726.56
-        },
-        {
-          "time": 1797625800,
-          "close": 727.31
-        },
-        {
-          "time": 1797863400,
-          "close": 730.59998
-        },
-        {
-          "time": 1797867000,
-          "close": 730.72998
-        },
-        {
-          "time": 1797870600,
-          "close": 729.28998
-        },
-        {
-          "time": 1797874200,
-          "close": 730.15997
-        },
-        {
-          "time": 1797877800,
-          "close": 730.29999
-        },
-        {
-          "time": 1797881400,
-          "close": 731.08002
-        },
-        {
-          "time": 1797885000,
-          "close": 731.53998
-        },
-        {
-          "time": 1797949800,
-          "close": 728.59497
-        },
-        {
-          "time": 1797953400,
-          "close": 726.38
-        },
-        {
-          "time": 1797957000,
-          "close": 724.71002
-        },
-        {
-          "time": 1797960600,
-          "close": 727.16998
-        },
-        {
-          "time": 1797964200,
-          "close": 727.16998
-        },
-        {
-          "time": 1797967800,
-          "close": 727.58392
-        },
-        {
-          "time": 1797971400,
-          "close": 728.67999
-        },
-        {
-          "time": 1798036200,
-          "close": 729.01001
-        },
-        {
-          "time": 1798039800,
-          "close": 729.625
-        },
-        {
-          "time": 1798043400,
-          "close": 730.66498
-        },
-        {
-          "time": 1798047000,
-          "close": 732.46002
-        },
-        {
-          "time": 1798050600,
-          "close": 732.66998
-        },
-        {
-          "time": 1798054200,
-          "close": 733.09003
-        },
-        {
-          "time": 1798057800,
-          "close": 734.46002
-        },
-        {
-          "time": 1798122600,
-          "close": 739.77002
-        },
-        {
-          "time": 1798126200,
-          "close": 740.25
-        },
-        {
-          "time": 1798129800,
-          "close": 740.22998
-        },
-        {
-          "time": 1798135200,
-          "close": 738.96002
-        }
-      ],
-      "currency": "USD",
-      "price": 738.9600219726562,
-      "volume_source": "unavailable"
+      }
     },
     {
       "id": "QQQ",
@@ -3455,373 +2763,27 @@
       "source_url": "https://finance.yahoo.com/quote/QQQ/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "reported",
-      "error": null,
-      "bars": 141,
-      "as_of": 1798135200,
-      "score": 71,
-      "bias": "bullish",
-      "reasons": [
-        "ממוצע 20 מעל 50"
-      ],
-      "flags": [
-        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
-      ],
+      "status": "unavailable",
+      "error": "ValueError",
+      "score": null,
+      "bias": "unavailable",
+      "price": null,
+      "as_of": null,
+      "indicators": {},
       "backtest": {
-        "status": "insufficient_history",
-        "trades": 0,
-        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+        "status": "not_run"
       },
+      "chart": [],
+      "reasons": [
+        "לא התקבלו מספיק נתונים אמינים מהספק"
+      ],
+      "flags": [],
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      },
-      "indicators": {
-        "close": 679.4,
-        "ema20": 674.7335,
-        "ema50": 666.5861,
-        "sma200": null,
-        "rsi14": 63.7441,
-        "atr14": 3.2062,
-        "momentum20_pct": 0.4836,
-        "change_pct": -0.3871,
-        "rvol": null,
-        "cmf20": null,
-        "mfi14": null,
-        "obv_direction": null,
-        "rolling_vwap20": null,
-        "volume_available": false,
-        "sweep": "none",
-        "breakout": "none",
-        "fvg": "none"
-      },
-      "chart": [
-        {
-          "time": 1796830200,
-          "close": 652.47992
-        },
-        {
-          "time": 1796833800,
-          "close": 650.73999
-        },
-        {
-          "time": 1796837400,
-          "close": 651.27301
-        },
-        {
-          "time": 1796841000,
-          "close": 645.64001
-        },
-        {
-          "time": 1796844600,
-          "close": 643.59998
-        },
-        {
-          "time": 1796848200,
-          "close": 653.81
-        },
-        {
-          "time": 1796913000,
-          "close": 644.75
-        },
-        {
-          "time": 1796916600,
-          "close": 642.17999
-        },
-        {
-          "time": 1796920200,
-          "close": 639.43701
-        },
-        {
-          "time": 1796923800,
-          "close": 634.92999
-        },
-        {
-          "time": 1796927400,
-          "close": 635.58002
-        },
-        {
-          "time": 1796931000,
-          "close": 634.40002
-        },
-        {
-          "time": 1796934600,
-          "close": 632.41998
-        },
-        {
-          "time": 1796999400,
-          "close": 637.04999
-        },
-        {
-          "time": 1797003000,
-          "close": 643.53998
-        },
-        {
-          "time": 1797006600,
-          "close": 642.22498
-        },
-        {
-          "time": 1797010200,
-          "close": 643.23462
-        },
-        {
-          "time": 1797013800,
-          "close": 641.79498
-        },
-        {
-          "time": 1797017400,
-          "close": 639.08002
-        },
-        {
-          "time": 1797021000,
-          "close": 640.40997
-        },
-        {
-          "time": 1797258600,
-          "close": 647.90002
-        },
-        {
-          "time": 1797262200,
-          "close": 644.52002
-        },
-        {
-          "time": 1797265800,
-          "close": 635.19
-        },
-        {
-          "time": 1797269400,
-          "close": 637.48999
-        },
-        {
-          "time": 1797273000,
-          "close": 637.05499
-        },
-        {
-          "time": 1797276600,
-          "close": 636.34998
-        },
-        {
-          "time": 1797280200,
-          "close": 631.76001
-        },
-        {
-          "time": 1797345000,
-          "close": 632.995
-        },
-        {
-          "time": 1797348600,
-          "close": 634.60358
-        },
-        {
-          "time": 1797352200,
-          "close": 632.70001
-        },
-        {
-          "time": 1797355800,
-          "close": 632.20111
-        },
-        {
-          "time": 1797359400,
-          "close": 632.82001
-        },
-        {
-          "time": 1797363000,
-          "close": 630.88
-        },
-        {
-          "time": 1797366600,
-          "close": 626.34003
-        },
-        {
-          "time": 1797431400,
-          "close": 633.41498
-        },
-        {
-          "time": 1797435000,
-          "close": 628.995
-        },
-        {
-          "time": 1797438600,
-          "close": 632.02002
-        },
-        {
-          "time": 1797442200,
-          "close": 633.58209
-        },
-        {
-          "time": 1797445800,
-          "close": 639.85498
-        },
-        {
-          "time": 1797449400,
-          "close": 641.60999
-        },
-        {
-          "time": 1797453000,
-          "close": 638.84998
-        },
-        {
-          "time": 1797517800,
-          "close": 658.60999
-        },
-        {
-          "time": 1797521400,
-          "close": 662.19623
-        },
-        {
-          "time": 1797525000,
-          "close": 663.07001
-        },
-        {
-          "time": 1797528600,
-          "close": 665.38
-        },
-        {
-          "time": 1797532200,
-          "close": 663.5
-        },
-        {
-          "time": 1797535800,
-          "close": 666.45001
-        },
-        {
-          "time": 1797539400,
-          "close": 667.55402
-        },
-        {
-          "time": 1797604200,
-          "close": 669.41992
-        },
-        {
-          "time": 1797607800,
-          "close": 673.77002
-        },
-        {
-          "time": 1797611400,
-          "close": 676.34998
-        },
-        {
-          "time": 1797615000,
-          "close": 675.83002
-        },
-        {
-          "time": 1797618600,
-          "close": 676.04999
-        },
-        {
-          "time": 1797622200,
-          "close": 676.23999
-        },
-        {
-          "time": 1797625800,
-          "close": 677.79999
-        },
-        {
-          "time": 1797863400,
-          "close": 674.53998
-        },
-        {
-          "time": 1797867000,
-          "close": 674.76001
-        },
-        {
-          "time": 1797870600,
-          "close": 674.88
-        },
-        {
-          "time": 1797874200,
-          "close": 675.75
-        },
-        {
-          "time": 1797877800,
-          "close": 676.13
-        },
-        {
-          "time": 1797881400,
-          "close": 676.76501
-        },
-        {
-          "time": 1797885000,
-          "close": 678.0
-        },
-        {
-          "time": 1797949800,
-          "close": 669.04999
-        },
-        {
-          "time": 1797953400,
-          "close": 665.69
-        },
-        {
-          "time": 1797957000,
-          "close": 663.5
-        },
-        {
-          "time": 1797960600,
-          "close": 666.81
-        },
-        {
-          "time": 1797964200,
-          "close": 667.48999
-        },
-        {
-          "time": 1797967800,
-          "close": 667.52002
-        },
-        {
-          "time": 1797971400,
-          "close": 669.17499
-        },
-        {
-          "time": 1798036200,
-          "close": 671.03003
-        },
-        {
-          "time": 1798039800,
-          "close": 671.95001
-        },
-        {
-          "time": 1798043400,
-          "close": 672.73999
-        },
-        {
-          "time": 1798047000,
-          "close": 674.66467
-        },
-        {
-          "time": 1798050600,
-          "close": 674.69
-        },
-        {
-          "time": 1798054200,
-          "close": 675.53003
-        },
-        {
-          "time": 1798057800,
-          "close": 677.22998
-        },
-        {
-          "time": 1798122600,
-          "close": 682.35999
-        },
-        {
-          "time": 1798126200,
-          "close": 682.86499
-        },
-        {
-          "time": 1798129800,
-          "close": 682.03998
-        },
-        {
-          "time": 1798135200,
-          "close": 679.40002
-        }
-      ],
-      "currency": "USD",
-      "price": 679.4000244140625,
-      "volume_source": "unavailable"
+      }
     },
     {
       "id": "SMH",
@@ -7677,7 +6639,7 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1798380000,
+      "as_of": 1798398000,
       "score": 79,
       "bias": "bullish",
       "reasons": [
@@ -7687,11 +6649,11 @@
       "flags": [],
       "backtest": {
         "status": "measured",
-        "trades": 15,
-        "win_rate_pct": 60.0,
-        "total_return_pct": 2.07,
+        "trades": 14,
+        "win_rate_pct": 64.3,
+        "total_return_pct": 3.55,
         "max_drawdown_pct": -4.05,
-        "buy_hold_same_window_pct": 6.97,
+        "buy_hold_same_window_pct": 7.55,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -7702,45 +6664,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 49804.1,
-        "ema20": 49525.0315,
-        "ema50": 49323.9556,
-        "sma200": 47529.8925,
-        "rsi14": 58.2847,
-        "atr14": 337.718,
-        "momentum20_pct": 0.4364,
-        "change_pct": 0.4895,
-        "rvol": 1.141,
-        "cmf20": -0.0088,
-        "mfi14": 47.2511,
-        "obv_direction": -1,
-        "rolling_vwap20": 49476.5831,
+        "close": 50156.4,
+        "ema20": 49736.7644,
+        "ema50": 49456.1236,
+        "sma200": 47603.2685,
+        "rsi14": 64.5631,
+        "atr14": 315.9729,
+        "momentum20_pct": 1.741,
+        "change_pct": -0.0315,
+        "rvol": 0.525,
+        "cmf20": -0.0213,
+        "mfi14": 68.8164,
+        "obv_direction": 1,
+        "rolling_vwap20": 49676.1405,
         "volume_available": true,
         "sweep": "none",
         "breakout": "none",
         "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1798095600,
-          "close": 47757.9
-        },
-        {
-          "time": 1798099200,
-          "close": 48029.3
-        },
-        {
-          "time": 1798102800,
-          "close": 48197.6
-        },
-        {
-          "time": 1798106400,
-          "close": 48178.5
-        },
-        {
-          "time": 1798110000,
-          "close": 48271.2
-        },
         {
           "time": 1798113600,
           "close": 48448.2
@@ -8040,10 +6982,30 @@
         {
           "time": 1798380000,
           "close": 49804.1
+        },
+        {
+          "time": 1798383600,
+          "close": 49894.6
+        },
+        {
+          "time": 1798387200,
+          "close": 49856.5
+        },
+        {
+          "time": 1798390800,
+          "close": 50151.9
+        },
+        {
+          "time": 1798394400,
+          "close": 50172.2
+        },
+        {
+          "time": 1798398000,
+          "close": 50156.4
         }
       ],
       "currency": "USD",
-      "price": 49804.1,
+      "price": 50156.4,
       "volume_source": "exchange volume"
     },
     {
@@ -8442,7 +7404,7 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1798380000,
+      "as_of": 1798398000,
       "score": 79,
       "bias": "bullish",
       "reasons": [
@@ -8453,10 +7415,10 @@
       "backtest": {
         "status": "measured",
         "trades": 15,
-        "win_rate_pct": 46.7,
-        "total_return_pct": 0.25,
-        "max_drawdown_pct": -3.91,
-        "buy_hold_same_window_pct": 2.81,
+        "win_rate_pct": 40.0,
+        "total_return_pct": -0.57,
+        "max_drawdown_pct": -4.15,
+        "buy_hold_same_window_pct": 3.35,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -8467,45 +7429,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 1593.19,
-        "ema20": 1585.0621,
-        "ema50": 1577.4153,
-        "sma200": 1541.1352,
-        "rsi14": 58.2959,
-        "atr14": 11.3621,
-        "momentum20_pct": 0.7328,
-        "change_pct": 0.5224,
-        "rvol": 1.3782,
-        "cmf20": 0.0506,
-        "mfi14": 48.1029,
+        "close": 1606.38,
+        "ema20": 1592.2983,
+        "ema50": 1582.0735,
+        "sma200": 1542.0096,
+        "rsi14": 63.7763,
+        "atr14": 11.0359,
+        "momentum20_pct": 1.7991,
+        "change_pct": -0.0143,
+        "rvol": 0.6632,
+        "cmf20": -0.0143,
+        "mfi14": 68.4613,
         "obv_direction": -1,
-        "rolling_vwap20": 1583.7069,
+        "rolling_vwap20": 1592.8975,
         "volume_available": true,
         "sweep": "none",
         "breakout": "none",
         "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1798095600,
-          "close": 1552.1
-        },
-        {
-          "time": 1798099200,
-          "close": 1565.54
-        },
-        {
-          "time": 1798102800,
-          "close": 1571.69
-        },
-        {
-          "time": 1798106400,
-          "close": 1566.06
-        },
-        {
-          "time": 1798110000,
-          "close": 1562.19
-        },
         {
           "time": 1798113600,
           "close": 1567.41
@@ -8805,10 +7747,30 @@
         {
           "time": 1798380000,
           "close": 1593.19
+        },
+        {
+          "time": 1798383600,
+          "close": 1598.24
+        },
+        {
+          "time": 1798387200,
+          "close": 1594.44
+        },
+        {
+          "time": 1798390800,
+          "close": 1608.75
+        },
+        {
+          "time": 1798394400,
+          "close": 1606.61
+        },
+        {
+          "time": 1798398000,
+          "close": 1606.38
         }
       ],
       "currency": "USD",
-      "price": 1593.19,
+      "price": 1606.38,
       "volume_source": "exchange volume"
     }
   ],
