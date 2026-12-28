@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T06:55:34Z",
-  "status": "partial",
+  "generated_at": "2026-12-28T19:13:30Z",
+  "status": "complete",
   "coverage": {
-    "valid": 21,
-    "unavailable": 3,
+    "valid": 24,
+    "unavailable": 0,
     "cross_verified": 0,
     "total": 24
   },
@@ -21,7 +21,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 100,
       "bias": "bullish",
@@ -53,7 +53,7 @@
       "indicators": {
         "close": 208.16,
         "ema20": 189.61,
-        "ema50": 182.3551,
+        "ema50": 182.3549,
         "sma200": 158.9184,
         "rsi14": 68.7362,
         "atr14": 7.9392,
@@ -405,27 +405,373 @@
       "source_url": "https://finance.yahoo.com/quote/PLTR/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "unavailable",
-      "error": "ValueError",
-      "score": null,
-      "bias": "unavailable",
-      "price": null,
-      "as_of": null,
-      "indicators": {},
-      "backtest": {
-        "status": "not_run"
-      },
-      "chart": [],
+      "status": "reported",
+      "error": null,
+      "bars": 134,
+      "as_of": 1798479000,
+      "score": 71,
+      "bias": "bullish",
       "reasons": [
-        "לא התקבלו מספיק נתונים אמינים מהספק"
+        "ממוצע 20 מעל 50"
       ],
-      "flags": [],
+      "flags": [
+        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
+      ],
+      "backtest": {
+        "status": "insufficient_history",
+        "trades": 0,
+        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+      },
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      }
+      },
+      "indicators": {
+        "close": 206.71,
+        "ema20": 206.2316,
+        "ema50": 201.0838,
+        "sma200": null,
+        "rsi14": 57.9539,
+        "atr14": 1.9505,
+        "momentum20_pct": 1.0757,
+        "change_pct": 0.369,
+        "rvol": null,
+        "cmf20": null,
+        "mfi14": null,
+        "obv_direction": null,
+        "rolling_vwap20": null,
+        "volume_available": false,
+        "sweep": "none",
+        "breakout": "none",
+        "fvg": "none"
+      },
+      "chart": [
+        {
+          "time": 1796844600,
+          "close": 185.9201
+        },
+        {
+          "time": 1796848200,
+          "close": 188.46001
+        },
+        {
+          "time": 1796913000,
+          "close": 186.862
+        },
+        {
+          "time": 1796916600,
+          "close": 185.19
+        },
+        {
+          "time": 1796920200,
+          "close": 185.64999
+        },
+        {
+          "time": 1796923800,
+          "close": 183.61
+        },
+        {
+          "time": 1796927400,
+          "close": 182.745
+        },
+        {
+          "time": 1796931000,
+          "close": 181.015
+        },
+        {
+          "time": 1796934600,
+          "close": 180.85001
+        },
+        {
+          "time": 1796999400,
+          "close": 177.33
+        },
+        {
+          "time": 1797003000,
+          "close": 179.72501
+        },
+        {
+          "time": 1797006600,
+          "close": 179.05
+        },
+        {
+          "time": 1797010200,
+          "close": 179.96001
+        },
+        {
+          "time": 1797013800,
+          "close": 179.44501
+        },
+        {
+          "time": 1797017400,
+          "close": 179.77
+        },
+        {
+          "time": 1797021000,
+          "close": 179.81
+        },
+        {
+          "time": 1797258600,
+          "close": 182.53999
+        },
+        {
+          "time": 1797262200,
+          "close": 179.39999
+        },
+        {
+          "time": 1797265800,
+          "close": 177.28999
+        },
+        {
+          "time": 1797269400,
+          "close": 176.64
+        },
+        {
+          "time": 1797273000,
+          "close": 176.84
+        },
+        {
+          "time": 1797276600,
+          "close": 177.735
+        },
+        {
+          "time": 1797280200,
+          "close": 175.89999
+        },
+        {
+          "time": 1797345000,
+          "close": 178.89999
+        },
+        {
+          "time": 1797348600,
+          "close": 180.59
+        },
+        {
+          "time": 1797352200,
+          "close": 180.7
+        },
+        {
+          "time": 1797355800,
+          "close": 180.455
+        },
+        {
+          "time": 1797359400,
+          "close": 179.255
+        },
+        {
+          "time": 1797363000,
+          "close": 178.685
+        },
+        {
+          "time": 1797366600,
+          "close": 177.95
+        },
+        {
+          "time": 1797431400,
+          "close": 180.73
+        },
+        {
+          "time": 1797435000,
+          "close": 178.97501
+        },
+        {
+          "time": 1797438600,
+          "close": 179.66051
+        },
+        {
+          "time": 1797442200,
+          "close": 179.17999
+        },
+        {
+          "time": 1797445800,
+          "close": 182.94501
+        },
+        {
+          "time": 1797449400,
+          "close": 183.825
+        },
+        {
+          "time": 1797453000,
+          "close": 182.88
+        },
+        {
+          "time": 1797517800,
+          "close": 188.7925
+        },
+        {
+          "time": 1797521400,
+          "close": 190.98
+        },
+        {
+          "time": 1797525000,
+          "close": 191.97501
+        },
+        {
+          "time": 1797528600,
+          "close": 193.04781
+        },
+        {
+          "time": 1797532200,
+          "close": 193.66
+        },
+        {
+          "time": 1797535800,
+          "close": 195.815
+        },
+        {
+          "time": 1797539400,
+          "close": 194.74001
+        },
+        {
+          "time": 1797604200,
+          "close": 205.35001
+        },
+        {
+          "time": 1797607800,
+          "close": 205.31
+        },
+        {
+          "time": 1797611400,
+          "close": 204.655
+        },
+        {
+          "time": 1797615000,
+          "close": 203.795
+        },
+        {
+          "time": 1797618600,
+          "close": 203.86
+        },
+        {
+          "time": 1797622200,
+          "close": 203.72
+        },
+        {
+          "time": 1797625800,
+          "close": 204.28999
+        },
+        {
+          "time": 1797863400,
+          "close": 205.9399
+        },
+        {
+          "time": 1797867000,
+          "close": 205.30499
+        },
+        {
+          "time": 1797870600,
+          "close": 207.85001
+        },
+        {
+          "time": 1797874200,
+          "close": 208.42
+        },
+        {
+          "time": 1797877800,
+          "close": 208.77499
+        },
+        {
+          "time": 1797881400,
+          "close": 208.83
+        },
+        {
+          "time": 1797885000,
+          "close": 207.00999
+        },
+        {
+          "time": 1797949800,
+          "close": 206.155
+        },
+        {
+          "time": 1797953400,
+          "close": 204.50999
+        },
+        {
+          "time": 1797957000,
+          "close": 203.73
+        },
+        {
+          "time": 1797960600,
+          "close": 205.32001
+        },
+        {
+          "time": 1797964200,
+          "close": 205.325
+        },
+        {
+          "time": 1797967800,
+          "close": 204.5997
+        },
+        {
+          "time": 1797971400,
+          "close": 205.75
+        },
+        {
+          "time": 1798036200,
+          "close": 205.77499
+        },
+        {
+          "time": 1798039800,
+          "close": 207.675
+        },
+        {
+          "time": 1798043400,
+          "close": 207.3125
+        },
+        {
+          "time": 1798047000,
+          "close": 207.74001
+        },
+        {
+          "time": 1798050600,
+          "close": 207.52
+        },
+        {
+          "time": 1798054200,
+          "close": 207.63
+        },
+        {
+          "time": 1798057800,
+          "close": 207.82001
+        },
+        {
+          "time": 1798122600,
+          "close": 207.87
+        },
+        {
+          "time": 1798126200,
+          "close": 208.14999
+        },
+        {
+          "time": 1798129800,
+          "close": 207.89999
+        },
+        {
+          "time": 1798135200,
+          "close": 207.55
+        },
+        {
+          "time": 1798468200,
+          "close": 206.59
+        },
+        {
+          "time": 1798471800,
+          "close": 205.69
+        },
+        {
+          "time": 1798475400,
+          "close": 205.95
+        },
+        {
+          "time": 1798479000,
+          "close": 206.71001
+        }
+      ],
+      "currency": "USD",
+      "price": 206.7100067138672,
+      "volume_source": "unavailable"
     },
     {
       "id": "NVDA",
@@ -439,7 +785,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 31,
       "bias": "bearish",
@@ -820,7 +1166,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 63,
       "bias": "neutral",
@@ -850,7 +1196,7 @@
       "indicators": {
         "close": 481.1,
         "ema20": 467.4729,
-        "ema50": 483.2926,
+        "ema50": 483.2927,
         "sma200": 458.078,
         "rsi14": 51.9705,
         "atr14": 33.5058,
@@ -1204,7 +1550,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 26,
       "bias": "bearish",
@@ -1234,7 +1580,7 @@
       "indicators": {
         "close": 466.63,
         "ema20": 460.946,
-        "ema50": 480.086,
+        "ema50": 480.0858,
         "sma200": 450.4704,
         "rsi14": 49.7193,
         "atr14": 13.5824,
@@ -1588,7 +1934,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 26,
       "bias": "bearish",
@@ -1611,7 +1957,7 @@
       "indicators": {
         "close": 348.11,
         "ema20": 350.3534,
-        "ema50": 371.5103,
+        "ema50": 371.5105,
         "sma200": 401.923,
         "rsi14": 47.2372,
         "atr14": 15.3888,
@@ -1965,7 +2311,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 68,
       "bias": "bullish",
@@ -2349,27 +2695,373 @@
       "source_url": "https://finance.yahoo.com/quote/SPY/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "unavailable",
-      "error": "ValueError",
-      "score": null,
-      "bias": "unavailable",
-      "price": null,
-      "as_of": null,
-      "indicators": {},
-      "backtest": {
-        "status": "not_run"
-      },
-      "chart": [],
+      "status": "reported",
+      "error": null,
+      "bars": 134,
+      "as_of": 1798479000,
+      "score": 71,
+      "bias": "bullish",
       "reasons": [
-        "לא התקבלו מספיק נתונים אמינים מהספק"
+        "ממוצע 20 מעל 50"
       ],
-      "flags": [],
+      "flags": [
+        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
+      ],
+      "backtest": {
+        "status": "insufficient_history",
+        "trades": 0,
+        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+      },
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      }
+      },
+      "indicators": {
+        "close": 737.9,
+        "ema20": 734.008,
+        "ema50": 726.9621,
+        "sma200": null,
+        "rsi14": 67.4822,
+        "atr14": 2.2765,
+        "momentum20_pct": 1.5859,
+        "change_pct": 0.0705,
+        "rvol": null,
+        "cmf20": null,
+        "mfi14": null,
+        "obv_direction": null,
+        "rolling_vwap20": null,
+        "volume_available": false,
+        "sweep": "none",
+        "breakout": "none",
+        "fvg": "none"
+      },
+      "chart": [
+        {
+          "time": 1796844600,
+          "close": 716.26001
+        },
+        {
+          "time": 1796848200,
+          "close": 724.63
+        },
+        {
+          "time": 1796913000,
+          "close": 714.57001
+        },
+        {
+          "time": 1796916600,
+          "close": 711.84998
+        },
+        {
+          "time": 1796920200,
+          "close": 709.21002
+        },
+        {
+          "time": 1796923800,
+          "close": 705.78998
+        },
+        {
+          "time": 1796927400,
+          "close": 706.69
+        },
+        {
+          "time": 1796931000,
+          "close": 704.65002
+        },
+        {
+          "time": 1796934600,
+          "close": 703.41998
+        },
+        {
+          "time": 1796999400,
+          "close": 705.33002
+        },
+        {
+          "time": 1797003000,
+          "close": 709.98999
+        },
+        {
+          "time": 1797006600,
+          "close": 708.69501
+        },
+        {
+          "time": 1797010200,
+          "close": 709.40997
+        },
+        {
+          "time": 1797013800,
+          "close": 708.09991
+        },
+        {
+          "time": 1797017400,
+          "close": 705.48999
+        },
+        {
+          "time": 1797021000,
+          "close": 705.37
+        },
+        {
+          "time": 1797258600,
+          "close": 710.15997
+        },
+        {
+          "time": 1797262200,
+          "close": 707.42999
+        },
+        {
+          "time": 1797265800,
+          "close": 699.92999
+        },
+        {
+          "time": 1797269400,
+          "close": 701.92999
+        },
+        {
+          "time": 1797273000,
+          "close": 701.78003
+        },
+        {
+          "time": 1797276600,
+          "close": 700.77502
+        },
+        {
+          "time": 1797280200,
+          "close": 697.39001
+        },
+        {
+          "time": 1797345000,
+          "close": 695.47998
+        },
+        {
+          "time": 1797348600,
+          "close": 695.59003
+        },
+        {
+          "time": 1797352200,
+          "close": 692.96002
+        },
+        {
+          "time": 1797355800,
+          "close": 692.80017
+        },
+        {
+          "time": 1797359400,
+          "close": 693.72998
+        },
+        {
+          "time": 1797363000,
+          "close": 692.25
+        },
+        {
+          "time": 1797366600,
+          "close": 688.53003
+        },
+        {
+          "time": 1797431400,
+          "close": 691.005
+        },
+        {
+          "time": 1797435000,
+          "close": 688.70001
+        },
+        {
+          "time": 1797438600,
+          "close": 691.9505
+        },
+        {
+          "time": 1797442200,
+          "close": 692.81
+        },
+        {
+          "time": 1797445800,
+          "close": 697.41998
+        },
+        {
+          "time": 1797449400,
+          "close": 698.10999
+        },
+        {
+          "time": 1797453000,
+          "close": 696.09003
+        },
+        {
+          "time": 1797517800,
+          "close": 711.90002
+        },
+        {
+          "time": 1797521400,
+          "close": 714.45001
+        },
+        {
+          "time": 1797525000,
+          "close": 715.41998
+        },
+        {
+          "time": 1797528600,
+          "close": 717.66998
+        },
+        {
+          "time": 1797532200,
+          "close": 716.22998
+        },
+        {
+          "time": 1797535800,
+          "close": 718.57501
+        },
+        {
+          "time": 1797539400,
+          "close": 719.09003
+        },
+        {
+          "time": 1797604200,
+          "close": 721.59998
+        },
+        {
+          "time": 1797607800,
+          "close": 726.12
+        },
+        {
+          "time": 1797611400,
+          "close": 727.97998
+        },
+        {
+          "time": 1797615000,
+          "close": 726.23999
+        },
+        {
+          "time": 1797618600,
+          "close": 726.14001
+        },
+        {
+          "time": 1797622200,
+          "close": 726.56
+        },
+        {
+          "time": 1797625800,
+          "close": 727.31
+        },
+        {
+          "time": 1797863400,
+          "close": 730.59998
+        },
+        {
+          "time": 1797867000,
+          "close": 730.72998
+        },
+        {
+          "time": 1797870600,
+          "close": 729.28998
+        },
+        {
+          "time": 1797874200,
+          "close": 730.15997
+        },
+        {
+          "time": 1797877800,
+          "close": 730.29999
+        },
+        {
+          "time": 1797881400,
+          "close": 731.08002
+        },
+        {
+          "time": 1797885000,
+          "close": 731.53998
+        },
+        {
+          "time": 1797949800,
+          "close": 728.59497
+        },
+        {
+          "time": 1797953400,
+          "close": 726.38
+        },
+        {
+          "time": 1797957000,
+          "close": 724.71002
+        },
+        {
+          "time": 1797960600,
+          "close": 727.16998
+        },
+        {
+          "time": 1797964200,
+          "close": 727.16998
+        },
+        {
+          "time": 1797967800,
+          "close": 727.58392
+        },
+        {
+          "time": 1797971400,
+          "close": 728.67999
+        },
+        {
+          "time": 1798036200,
+          "close": 729.01001
+        },
+        {
+          "time": 1798039800,
+          "close": 729.625
+        },
+        {
+          "time": 1798043400,
+          "close": 730.66498
+        },
+        {
+          "time": 1798047000,
+          "close": 732.46002
+        },
+        {
+          "time": 1798050600,
+          "close": 732.66998
+        },
+        {
+          "time": 1798054200,
+          "close": 733.09003
+        },
+        {
+          "time": 1798057800,
+          "close": 734.46002
+        },
+        {
+          "time": 1798122600,
+          "close": 739.77002
+        },
+        {
+          "time": 1798126200,
+          "close": 740.25
+        },
+        {
+          "time": 1798129800,
+          "close": 740.22998
+        },
+        {
+          "time": 1798135200,
+          "close": 738.96002
+        },
+        {
+          "time": 1798468200,
+          "close": 737.29999
+        },
+        {
+          "time": 1798471800,
+          "close": 736.22998
+        },
+        {
+          "time": 1798475400,
+          "close": 737.38
+        },
+        {
+          "time": 1798479000,
+          "close": 737.90002
+        }
+      ],
+      "currency": "USD",
+      "price": 737.9000244140625,
+      "volume_source": "unavailable"
     },
     {
       "id": "QQQ",
@@ -2383,7 +3075,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 47,
       "bias": "neutral",
@@ -2763,27 +3455,373 @@
       "source_url": "https://finance.yahoo.com/quote/QQQ/history/",
       "market_data_verification": "single_source",
       "pricing_basis": "unofficial chart feed",
-      "status": "unavailable",
-      "error": "ValueError",
-      "score": null,
-      "bias": "unavailable",
-      "price": null,
-      "as_of": null,
-      "indicators": {},
-      "backtest": {
-        "status": "not_run"
-      },
-      "chart": [],
+      "status": "reported",
+      "error": null,
+      "bars": 134,
+      "as_of": 1798479000,
+      "score": 71,
+      "bias": "bullish",
       "reasons": [
-        "לא התקבלו מספיק נתונים אמינים מהספק"
+        "ממוצע 20 מעל 50"
       ],
-      "flags": [],
+      "flags": [
+        "אין נפח מסחר אמין: RVOL/CMF/MFI/OBV לא מחושבים"
+      ],
+      "backtest": {
+        "status": "insufficient_history",
+        "trades": 0,
+        "method": "Fixed rule, last 25% chronological holdout, next-open execution"
+      },
       "data_needs": {
         "aggressor_side_trades": "unavailable",
         "level2_order_book": "unavailable",
         "options_flow": "unavailable",
         "institutional_identity": "unavailable"
-      }
+      },
+      "indicators": {
+        "close": 676.65,
+        "ema20": 675.107,
+        "ema50": 668.1674,
+        "sma200": null,
+        "rsi14": 56.7105,
+        "atr14": 3.1834,
+        "momentum20_pct": 1.6464,
+        "change_pct": 0.1369,
+        "rvol": null,
+        "cmf20": null,
+        "mfi14": null,
+        "obv_direction": null,
+        "rolling_vwap20": null,
+        "volume_available": false,
+        "sweep": "none",
+        "breakout": "none",
+        "fvg": "none"
+      },
+      "chart": [
+        {
+          "time": 1796844600,
+          "close": 643.59998
+        },
+        {
+          "time": 1796848200,
+          "close": 653.81
+        },
+        {
+          "time": 1796913000,
+          "close": 644.75
+        },
+        {
+          "time": 1796916600,
+          "close": 642.17999
+        },
+        {
+          "time": 1796920200,
+          "close": 639.43701
+        },
+        {
+          "time": 1796923800,
+          "close": 634.92999
+        },
+        {
+          "time": 1796927400,
+          "close": 635.58002
+        },
+        {
+          "time": 1796931000,
+          "close": 634.40002
+        },
+        {
+          "time": 1796934600,
+          "close": 632.41998
+        },
+        {
+          "time": 1796999400,
+          "close": 637.04999
+        },
+        {
+          "time": 1797003000,
+          "close": 643.53998
+        },
+        {
+          "time": 1797006600,
+          "close": 642.22498
+        },
+        {
+          "time": 1797010200,
+          "close": 643.23462
+        },
+        {
+          "time": 1797013800,
+          "close": 641.79498
+        },
+        {
+          "time": 1797017400,
+          "close": 639.08002
+        },
+        {
+          "time": 1797021000,
+          "close": 640.40997
+        },
+        {
+          "time": 1797258600,
+          "close": 647.90002
+        },
+        {
+          "time": 1797262200,
+          "close": 644.52002
+        },
+        {
+          "time": 1797265800,
+          "close": 635.19
+        },
+        {
+          "time": 1797269400,
+          "close": 637.48999
+        },
+        {
+          "time": 1797273000,
+          "close": 637.05499
+        },
+        {
+          "time": 1797276600,
+          "close": 636.34998
+        },
+        {
+          "time": 1797280200,
+          "close": 631.76001
+        },
+        {
+          "time": 1797345000,
+          "close": 632.995
+        },
+        {
+          "time": 1797348600,
+          "close": 634.60358
+        },
+        {
+          "time": 1797352200,
+          "close": 632.70001
+        },
+        {
+          "time": 1797355800,
+          "close": 632.20111
+        },
+        {
+          "time": 1797359400,
+          "close": 632.82001
+        },
+        {
+          "time": 1797363000,
+          "close": 630.88
+        },
+        {
+          "time": 1797366600,
+          "close": 626.34003
+        },
+        {
+          "time": 1797431400,
+          "close": 633.41498
+        },
+        {
+          "time": 1797435000,
+          "close": 628.995
+        },
+        {
+          "time": 1797438600,
+          "close": 632.02002
+        },
+        {
+          "time": 1797442200,
+          "close": 633.58209
+        },
+        {
+          "time": 1797445800,
+          "close": 639.85498
+        },
+        {
+          "time": 1797449400,
+          "close": 641.60999
+        },
+        {
+          "time": 1797453000,
+          "close": 638.84998
+        },
+        {
+          "time": 1797517800,
+          "close": 658.60999
+        },
+        {
+          "time": 1797521400,
+          "close": 662.19623
+        },
+        {
+          "time": 1797525000,
+          "close": 663.07001
+        },
+        {
+          "time": 1797528600,
+          "close": 665.38
+        },
+        {
+          "time": 1797532200,
+          "close": 663.5
+        },
+        {
+          "time": 1797535800,
+          "close": 666.45001
+        },
+        {
+          "time": 1797539400,
+          "close": 667.55402
+        },
+        {
+          "time": 1797604200,
+          "close": 669.41992
+        },
+        {
+          "time": 1797607800,
+          "close": 673.77002
+        },
+        {
+          "time": 1797611400,
+          "close": 676.34998
+        },
+        {
+          "time": 1797615000,
+          "close": 675.83002
+        },
+        {
+          "time": 1797618600,
+          "close": 676.04999
+        },
+        {
+          "time": 1797622200,
+          "close": 676.23999
+        },
+        {
+          "time": 1797625800,
+          "close": 677.79999
+        },
+        {
+          "time": 1797863400,
+          "close": 674.53998
+        },
+        {
+          "time": 1797867000,
+          "close": 674.76001
+        },
+        {
+          "time": 1797870600,
+          "close": 674.88
+        },
+        {
+          "time": 1797874200,
+          "close": 675.75
+        },
+        {
+          "time": 1797877800,
+          "close": 676.13
+        },
+        {
+          "time": 1797881400,
+          "close": 676.76501
+        },
+        {
+          "time": 1797885000,
+          "close": 678.0
+        },
+        {
+          "time": 1797949800,
+          "close": 669.04999
+        },
+        {
+          "time": 1797953400,
+          "close": 665.69
+        },
+        {
+          "time": 1797957000,
+          "close": 663.5
+        },
+        {
+          "time": 1797960600,
+          "close": 666.81
+        },
+        {
+          "time": 1797964200,
+          "close": 667.48999
+        },
+        {
+          "time": 1797967800,
+          "close": 667.52002
+        },
+        {
+          "time": 1797971400,
+          "close": 669.17499
+        },
+        {
+          "time": 1798036200,
+          "close": 671.03003
+        },
+        {
+          "time": 1798039800,
+          "close": 671.95001
+        },
+        {
+          "time": 1798043400,
+          "close": 672.73999
+        },
+        {
+          "time": 1798047000,
+          "close": 674.66467
+        },
+        {
+          "time": 1798050600,
+          "close": 674.69
+        },
+        {
+          "time": 1798054200,
+          "close": 675.53003
+        },
+        {
+          "time": 1798057800,
+          "close": 677.22998
+        },
+        {
+          "time": 1798122600,
+          "close": 682.35999
+        },
+        {
+          "time": 1798126200,
+          "close": 682.86499
+        },
+        {
+          "time": 1798129800,
+          "close": 682.03998
+        },
+        {
+          "time": 1798135200,
+          "close": 679.40002
+        },
+        {
+          "time": 1798468200,
+          "close": 676.31
+        },
+        {
+          "time": 1798471800,
+          "close": 674.65997
+        },
+        {
+          "time": 1798475400,
+          "close": 675.72498
+        },
+        {
+          "time": 1798479000,
+          "close": 676.65002
+        }
+      ],
+      "currency": "USD",
+      "price": 676.6500244140625,
+      "volume_source": "unavailable"
     },
     {
       "id": "SMH",
@@ -2797,7 +3835,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 47,
       "bias": "neutral",
@@ -2824,7 +3862,7 @@
       "indicators": {
         "close": 448.65,
         "ema20": 448.2838,
-        "ema50": 475.7472,
+        "ema50": 475.7474,
         "sma200": 529.324,
         "rsi14": 48.6938,
         "atr14": 22.1008,
@@ -3178,7 +4216,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 26,
       "bias": "bearish",
@@ -3201,7 +4239,7 @@
       "indicators": {
         "close": 268.07,
         "ema20": 267.4712,
-        "ema50": 272.0586,
+        "ema50": 272.0587,
         "sma200": 280.3801,
         "rsi14": 49.2695,
         "atr14": 4.4013,
@@ -3555,7 +4593,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 39,
       "bias": "neutral",
@@ -3935,7 +4973,7 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 251,
+      "bars": 250,
       "as_of": 1798122600,
       "score": 21,
       "bias": "bearish",
@@ -3967,7 +5005,7 @@
       "indicators": {
         "close": 136.02,
         "ema20": 137.3075,
-        "ema50": 140.8684,
+        "ema50": 140.8683,
         "sma200": 135.0211,
         "rsi14": 46.8444,
         "atr14": 4.1491,
@@ -4701,12 +5739,12 @@
       "pricing_basis": "unofficial chart feed",
       "status": "reported",
       "error": null,
-      "bars": 467,
-      "as_of": 1798434000,
-      "score": 53,
-      "bias": "neutral",
+      "bars": 480,
+      "as_of": 1798480800,
+      "score": 21,
+      "bias": "bearish",
       "reasons": [
-        "ממוצע 20 מעל 50",
+        "ממוצע 20 מתחת 50",
         "מחיר מתחת ממוצע 200"
       ],
       "flags": [
@@ -4724,14 +5762,14 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 1.0684,
-        "ema20": 1.0698,
-        "ema50": 1.0697,
-        "sma200": 1.0705,
-        "rsi14": 39.1735,
+        "close": 1.0671,
+        "ema20": 1.0683,
+        "ema50": 1.069,
+        "sma200": 1.0701,
+        "rsi14": 38.9885,
         "atr14": 0.0009,
-        "momentum20_pct": -0.2671,
-        "change_pct": -0.0641,
+        "momentum20_pct": -0.4162,
+        "change_pct": 0.0107,
         "rvol": null,
         "cmf20": null,
         "mfi14": null,
@@ -4743,58 +5781,6 @@
         "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1797919200,
-          "close": 1.06826
-        },
-        {
-          "time": 1797922800,
-          "close": 1.06872
-        },
-        {
-          "time": 1797926400,
-          "close": 1.07135
-        },
-        {
-          "time": 1797930000,
-          "close": 1.0717
-        },
-        {
-          "time": 1797933600,
-          "close": 1.07032
-        },
-        {
-          "time": 1797937200,
-          "close": 1.07009
-        },
-        {
-          "time": 1797940800,
-          "close": 1.06929
-        },
-        {
-          "time": 1797944400,
-          "close": 1.07021
-        },
-        {
-          "time": 1797948000,
-          "close": 1.07112
-        },
-        {
-          "time": 1797951600,
-          "close": 1.07043
-        },
-        {
-          "time": 1797955200,
-          "close": 1.07043
-        },
-        {
-          "time": 1797958800,
-          "close": 1.07055
-        },
-        {
-          "time": 1797962400,
-          "close": 1.07055
-        },
         {
           "time": 1797966000,
           "close": 1.07078
@@ -5062,10 +6048,62 @@
         {
           "time": 1798434000,
           "close": 1.06838
+        },
+        {
+          "time": 1798437600,
+          "close": 1.06963
+        },
+        {
+          "time": 1798441200,
+          "close": 1.06826
+        },
+        {
+          "time": 1798444800,
+          "close": 1.06769
+        },
+        {
+          "time": 1798448400,
+          "close": 1.0686
+        },
+        {
+          "time": 1798452000,
+          "close": 1.0686
+        },
+        {
+          "time": 1798455600,
+          "close": 1.06803
+        },
+        {
+          "time": 1798459200,
+          "close": 1.06815
+        },
+        {
+          "time": 1798462800,
+          "close": 1.06758
+        },
+        {
+          "time": 1798466400,
+          "close": 1.06724
+        },
+        {
+          "time": 1798470000,
+          "close": 1.06781
+        },
+        {
+          "time": 1798473600,
+          "close": 1.06712
+        },
+        {
+          "time": 1798477200,
+          "close": 1.06701
+        },
+        {
+          "time": 1798480800,
+          "close": 1.06712
         }
       ],
       "currency": "quote currency",
-      "price": 1.068376064300537,
+      "price": 1.067121982574463,
       "volume_source": "unavailable"
     },
     {
@@ -6984,26 +8022,22 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1798434000,
-      "score": 21,
+      "as_of": 1798480800,
+      "score": 34,
       "bias": "bearish",
       "reasons": [
         "ממוצע 20 מתחת 50",
         "מחיר מעל ממוצע 200",
-        "מומנטום 20 נרות שלילי",
-        "CMF שלילי (פרוקסי ללחץ מכירה)"
+        "מומנטום 20 נרות שלילי"
       ],
-      "flags": [
-        "נזילות שורי — תבנית בלבד, לא ראיה למניפולציה",
-        "פער שווי הוגן דובי — תבנית בלבד, לא ראיה למניפולציה"
-      ],
+      "flags": [],
       "backtest": {
         "status": "measured",
         "trades": 14,
         "win_rate_pct": 57.1,
-        "total_return_pct": 1.97,
-        "max_drawdown_pct": -4.05,
-        "buy_hold_same_window_pct": 3.07,
+        "total_return_pct": 2.2,
+        "max_drawdown_pct": -5.65,
+        "buy_hold_same_window_pct": 5.2,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -7014,77 +8048,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 48366.8,
-        "ema20": 49168.421,
-        "ema50": 49280.1247,
-        "sma200": 47698.9145,
-        "rsi14": 29.7275,
-        "atr14": 373.566,
-        "momentum20_pct": -2.5621,
-        "change_pct": 0.1383,
-        "rvol": 0.2166,
-        "cmf20": -0.1464,
-        "mfi14": 23.3063,
-        "obv_direction": -1,
-        "rolling_vwap20": 49453.8236,
+        "close": 48418.4,
+        "ema20": 48605.1019,
+        "ema50": 48908.8081,
+        "sma200": 47809.557,
+        "rsi14": 42.028,
+        "atr14": 373.9472,
+        "momentum20_pct": -2.2575,
+        "change_pct": -0.3012,
+        "rvol": 0.4488,
+        "cmf20": -0.0605,
+        "mfi14": 45.7906,
+        "obv_direction": 1,
+        "rolling_vwap20": 48593.7305,
         "volume_available": true,
-        "sweep": "bullish",
+        "sweep": "none",
         "breakout": "none",
-        "fvg": "bearish"
+        "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1798149600,
-          "close": 49012.0
-        },
-        {
-          "time": 1798153200,
-          "close": 49183.0
-        },
-        {
-          "time": 1798156800,
-          "close": 49307.6
-        },
-        {
-          "time": 1798160400,
-          "close": 49525.5
-        },
-        {
-          "time": 1798164000,
-          "close": 49339.7
-        },
-        {
-          "time": 1798167600,
-          "close": 49339.8
-        },
-        {
-          "time": 1798171200,
-          "close": 49319.8
-        },
-        {
-          "time": 1798174800,
-          "close": 49661.8
-        },
-        {
-          "time": 1798178400,
-          "close": 49708.1
-        },
-        {
-          "time": 1798182000,
-          "close": 49820.7
-        },
-        {
-          "time": 1798185600,
-          "close": 50052.9
-        },
-        {
-          "time": 1798189200,
-          "close": 50344.5
-        },
-        {
-          "time": 1798192800,
-          "close": 50387.5
-        },
         {
           "time": 1798196400,
           "close": 50312.1
@@ -7352,10 +8334,62 @@
         {
           "time": 1798434000,
           "close": 48366.8
+        },
+        {
+          "time": 1798437600,
+          "close": 48351.0
+        },
+        {
+          "time": 1798441200,
+          "close": 47972.8
+        },
+        {
+          "time": 1798444800,
+          "close": 48176.4
+        },
+        {
+          "time": 1798448400,
+          "close": 48284.7
+        },
+        {
+          "time": 1798452000,
+          "close": 48155.6
+        },
+        {
+          "time": 1798455600,
+          "close": 48105.0
+        },
+        {
+          "time": 1798459200,
+          "close": 48280.1
+        },
+        {
+          "time": 1798462800,
+          "close": 48587.2
+        },
+        {
+          "time": 1798466400,
+          "close": 48482.2
+        },
+        {
+          "time": 1798470000,
+          "close": 48498.3
+        },
+        {
+          "time": 1798473600,
+          "close": 48590.6
+        },
+        {
+          "time": 1798477200,
+          "close": 48564.7
+        },
+        {
+          "time": 1798480800,
+          "close": 48418.4
         }
       ],
       "currency": "USD",
-      "price": 48366.8,
+      "price": 48418.4,
       "volume_source": "exchange volume"
     },
     {
@@ -7754,23 +8788,23 @@
       "status": "reported",
       "error": null,
       "bars": 720,
-      "as_of": 1798434000,
-      "score": 21,
+      "as_of": 1798480800,
+      "score": 5,
       "bias": "bearish",
       "reasons": [
         "ממוצע 20 מתחת 50",
-        "מחיר מעל ממוצע 200",
+        "מחיר מתחת ממוצע 200",
         "מומנטום 20 נרות שלילי",
         "CMF שלילי (פרוקסי ללחץ מכירה)"
       ],
       "flags": [],
       "backtest": {
         "status": "measured",
-        "trades": 15,
-        "win_rate_pct": 40.0,
-        "total_return_pct": -4.44,
+        "trades": 14,
+        "win_rate_pct": 42.9,
+        "total_return_pct": -0.74,
         "max_drawdown_pct": -5.45,
-        "buy_hold_same_window_pct": 0.05,
+        "buy_hold_same_window_pct": 0.92,
         "cost_bps_round_trip": 20,
         "method": "Fixed long-only heuristic, 25% chronological holdout; next-bar OPEN, exit after 8 bars; no position sizing/borrow costs. NOT a forecast probability."
       },
@@ -7781,77 +8815,25 @@
         "institutional_identity": "unavailable"
       },
       "indicators": {
-        "close": 1555.74,
-        "ema20": 1576.845,
-        "ema50": 1578.0272,
-        "sma200": 1542.8481,
-        "rsi14": 33.9961,
-        "atr14": 12.533,
-        "momentum20_pct": -2.2985,
-        "change_pct": -0.1092,
-        "rvol": 0.1398,
-        "cmf20": -0.1289,
-        "mfi14": 33.4081,
+        "close": 1539.9,
+        "ema20": 1548.9277,
+        "ema50": 1561.7609,
+        "sma200": 1541.9071,
+        "rsi14": 39.869,
+        "atr14": 12.3802,
+        "momentum20_pct": -2.9073,
+        "change_pct": -0.1582,
+        "rvol": 0.9885,
+        "cmf20": -0.1416,
+        "mfi14": 32.1094,
         "obv_direction": -1,
-        "rolling_vwap20": 1587.0742,
+        "rolling_vwap20": 1547.6326,
         "volume_available": true,
         "sweep": "none",
         "breakout": "none",
         "fvg": "none"
       },
       "chart": [
-        {
-          "time": 1798149600,
-          "close": 1556.08
-        },
-        {
-          "time": 1798153200,
-          "close": 1560.0
-        },
-        {
-          "time": 1798156800,
-          "close": 1559.84
-        },
-        {
-          "time": 1798160400,
-          "close": 1568.61
-        },
-        {
-          "time": 1798164000,
-          "close": 1562.82
-        },
-        {
-          "time": 1798167600,
-          "close": 1564.08
-        },
-        {
-          "time": 1798171200,
-          "close": 1563.38
-        },
-        {
-          "time": 1798174800,
-          "close": 1573.05
-        },
-        {
-          "time": 1798178400,
-          "close": 1572.42
-        },
-        {
-          "time": 1798182000,
-          "close": 1577.44
-        },
-        {
-          "time": 1798185600,
-          "close": 1592.58
-        },
-        {
-          "time": 1798189200,
-          "close": 1595.96
-        },
-        {
-          "time": 1798192800,
-          "close": 1610.57
-        },
         {
           "time": 1798196400,
           "close": 1609.21
@@ -8119,10 +9101,62 @@
         {
           "time": 1798434000,
           "close": 1555.74
+        },
+        {
+          "time": 1798437600,
+          "close": 1548.11
+        },
+        {
+          "time": 1798441200,
+          "close": 1529.85
+        },
+        {
+          "time": 1798444800,
+          "close": 1532.78
+        },
+        {
+          "time": 1798448400,
+          "close": 1535.37
+        },
+        {
+          "time": 1798452000,
+          "close": 1533.45
+        },
+        {
+          "time": 1798455600,
+          "close": 1527.27
+        },
+        {
+          "time": 1798459200,
+          "close": 1533.8
+        },
+        {
+          "time": 1798462800,
+          "close": 1541.62
+        },
+        {
+          "time": 1798466400,
+          "close": 1538.07
+        },
+        {
+          "time": 1798470000,
+          "close": 1539.82
+        },
+        {
+          "time": 1798473600,
+          "close": 1546.08
+        },
+        {
+          "time": 1798477200,
+          "close": 1542.34
+        },
+        {
+          "time": 1798480800,
+          "close": 1539.9
         }
       ],
       "currency": "USD",
-      "price": 1555.74,
+      "price": 1539.9,
       "volume_source": "exchange volume"
     }
   ],
