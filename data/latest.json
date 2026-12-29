@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T19:28:08Z",
+  "generated_at": "2026-12-29T02:37:04Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3590.9399,
+      "price": 3606.74,
       "change_percent": null,
-      "as_of": "2026-12-28T19:27:52Z",
+      "as_of": "2026-12-29T02:36:52Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 48520.0,
-      "change_percent": -3.408,
-      "as_of": "2026-12-28T19:27:22Z",
+      "price": 49026.0,
+      "change_percent": 0.787,
+      "as_of": "2026-12-29T02:36:51Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1546.63,
-      "change_percent": -3.921,
-      "as_of": "2026-12-28T19:27:22Z",
+      "price": 1576.68,
+      "change_percent": 0.995,
+      "as_of": "2026-12-29T02:36:51Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -129,13 +129,6 @@
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
     }
   ],
-  "news": [
-    {
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "published_at": "2026-12-21T21:00:00Z",
-      "source": "Federal Reserve"
-    }
-  ],
+  "news": [],
   "disclaimer": "נתוני מקור חינמי, חלקם מעוכבים או אינדיקטיביים. ללא אימות צולב וללא המלצת השקעה."
 }
