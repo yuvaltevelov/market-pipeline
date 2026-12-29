@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T18:07:07Z",
+  "generated_at": "2026-12-29T23:44:30Z",
   "status": "partial",
   "quality": {
     "reported": 5,
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3550.0601,
+      "price": 3539.71,
       "change_percent": null,
-      "as_of": "2026-12-29T18:06:54Z",
+      "as_of": "2026-12-29T23:44:24Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 47916.0,
-      "change_percent": -1.207,
-      "as_of": "2026-12-29T18:05:51Z",
+      "price": 48031.0,
+      "change_percent": -1.961,
+      "as_of": "2026-12-29T23:43:55Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1528.94,
-      "change_percent": -0.809,
-      "as_of": "2026-12-29T18:06:13Z",
+      "price": 1536.16,
+      "change_percent": -2.325,
+      "as_of": "2026-12-29T23:43:55Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -129,6 +129,13 @@
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_at": "2026-12-29T19:00:00Z",
+      "source": "Federal Reserve"
+    }
+  ],
   "disclaimer": "נתוני מקור חינמי, חלקם מעוכבים או אינדיקטיביים. ללא אימות צולב וללא המלצת השקעה."
 }
