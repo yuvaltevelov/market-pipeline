@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T11:57:20Z",
+  "generated_at": "2026-12-30T19:40:13Z",
   "status": "partial",
   "quality": {
-    "reported": 4,
-    "stale": 1,
+    "reported": 5,
+    "stale": 0,
     "unavailable": 1,
     "cross_verified": 0,
     "source_errors": [
@@ -35,9 +35,9 @@
       "description": "ספוט אינדיקטיבי · אונקיית טרוי",
       "currency": "USD",
       "unit": "troy_oz",
-      "price": 3538.51,
+      "price": 3523.45,
       "change_percent": null,
-      "as_of": "2026-12-30T11:56:55Z",
+      "as_of": "2026-12-30T19:39:56Z",
       "granularity": "timestamp",
       "source": "Gold-API",
       "source_url": "https://gold-api.com/docs",
@@ -52,9 +52,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 48674.0,
-      "change_percent": 0.898,
-      "as_of": "2026-12-30T11:56:21Z",
+      "price": 48235.0,
+      "change_percent": 0.997,
+      "as_of": "2026-12-30T19:39:00Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
@@ -69,9 +69,9 @@
       "description": "קריפטו · USD",
       "currency": "USD",
       "unit": "coin",
-      "price": 1580.85,
-      "change_percent": 2.171,
-      "as_of": "2026-12-30T11:56:32Z",
+      "price": 1551.34,
+      "change_percent": 1.683,
+      "as_of": "2026-12-30T19:38:51Z",
       "granularity": "timestamp",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ethereum",
@@ -86,16 +86,16 @@
       "description": "נפט · חבית",
       "currency": "USD",
       "unit": "barrel",
-      "price": 93.05,
-      "change_percent": 1.13,
-      "as_of": "2026-12-22",
+      "price": 88.09,
+      "change_percent": -2.242,
+      "as_of": "2026-12-29",
       "granularity": "date",
       "source": "FRED / EIA",
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "pricing_basis": "daily_spot",
-      "quality": "stale",
+      "quality": "reported",
       "verification": "single_source",
-      "warning": "נתון ישן — אינו מחיר עדכני"
+      "warning": "המקור אינו אימות עצמאי נוסף"
     },
     {
       "id": "VIX",
@@ -103,9 +103,9 @@
       "description": "מדד תנודתיות",
       "currency": "index",
       "unit": "index",
-      "price": 15.43,
-      "change_percent": 4.116,
-      "as_of": "2026-12-28",
+      "price": 15.55,
+      "change_percent": 0.778,
+      "as_of": "2026-12-29",
       "granularity": "date",
       "source": "FRED / CBOE",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
@@ -118,7 +118,7 @@
   "signals": [
     {
       "title": "אימות מקורות",
-      "text": "4 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
+      "text": "5 מתוך 6 מקורות דיווחו נתון תקף לזמנם; אין אימות בלתי תלוי בין ספקים."
     },
     {
       "title": "זמן מדידה",
@@ -127,13 +127,15 @@
     {
       "title": "ניתוח זהיר",
       "text": "שינוי יומי אינו מעיד לבדו על סיבת התנועה או על תנועה עתידית."
-    },
-    {
-      "title": "מידע ישן",
-      "text": "1 נכסים סומנו כישנים ולא יוצגו כמחיר נוכחי."
     }
   ],
   "news": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "2026-12-30T19:00:00Z",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
